@@ -565,3 +565,74 @@ h2 {
   object-fit: contain;
   object-position: center;
 }
+
+
+.hero {
+  position: relative;
+  width: 100%;
+  min-height: 750px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: #f5f5f0;
+}
+
+.hero-background {
+  position: absolute;
+  inset: 0;
+  background-image: url("assets/BrowningMK3-thumb%20(6).jpeg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 750px;
+  padding: 80px 6%;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 6vw, 95px);
+  line-height: 1.05;
+  color: #19251f;
+}
+
+.hero h1 span {
+  display: block;
+  color: #899c83;
+  font-family: Georgia, serif;
+  font-style: italic;
+}
+
+.hero p {
+  max-width: 550px;
+  margin: 30px 0;
+  color: #68736c;
+  font-size: 18px;
+}
+
+.hero-button {
+  display: inline-block;
+  padding: 20px 28px;
+  background: #19251f;
+  color: white;
+  text-decoration: none;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 650px;
+  }
+
+  .hero-background {
+    background-position: 65% center;
+    opacity: 0.35;
+  }
+
+  .hero-content {
+    padding: 60px 25px;
+  }
+}
