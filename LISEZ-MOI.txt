@@ -1,0 +1,24 @@
+MA CROSSE 3D — SITE VITRINE MONOPAGE
+
+Fichiers :
+- index.html : contenu et navigation par ancres (défilement vers les sections).
+- style.css : mise en page et styles responsive.
+- images/ : emplacement prévu pour les photos à intégrer ultérieurement.
+
+Personnalisation avant publication :
+1. Dans index.html, remplacez VOTRE-EMAIL@EXEMPLE.FR dans le lien mailto par votre adresse.
+2. Remplacez les textes si vous souhaitez préciser les options et disponibilités.
+3. Pour intégrer une photo, copiez-la dans images/ puis remplacez un bloc photo-placeholder dans index.html par :
+   <img src="images/nom-de-photo.jpg" alt="Description de la photo">
+   Ajoutez class="photo" et adaptez le CSS si besoin.
+4. Ouvrez index.html dans un navigateur pour prévisualiser.
+
+Publication Cloudflare Pages :
+1. Connectez-vous à https://dash.cloudflare.com/
+2. Workers & Pages > Create application > Pages > Upload assets (libellés susceptibles d'évoluer).
+3. Nom du projet : ma-crosse-3d (si disponible).
+4. Téléversez index.html et style.css.
+5. Déployez. L'adresse sera du type https://ma-crosse-3d.pages.dev si le nom est disponible.
+
+La page est une vitrine de présentation, sans panier ni paiement. Le bouton e-mail ouvre le logiciel de messagerie du visiteur.
+La notice de compatibilité invite à faire vérifier toute intervention sur l'arme par un armurier qualifié. Les essais internes ne sont pas présentés comme une certification ou une garantie de sécurité.
