@@ -717,3 +717,28 @@ h2 {
     height: 160px;
   }
 }
+
+.intro-title {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.intro-photo {
+  display: block;
+  width: 100%;
+  max-width: 550px;
+  height: 300px;
+  object-fit: contain;
+  object-position: left center;
+  margin-top: 30px;
+  border-radius: 8px;
+}
+
+@media (max-width: 768px) {
+  .intro-photo {
+    max-width: 100%;
+    height: 230px;
+    margin-top: 20px;
+  }
+}
