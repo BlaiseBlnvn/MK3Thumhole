@@ -730,7 +730,7 @@ h2 {
   max-width: 550px;
   height: 150px;
   object-fit: contain;
-  object-position: left center;
+  object-position: left center center;
   margin-top: 30px;
   border-radius: 8px;
 }
