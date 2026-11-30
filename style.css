@@ -659,3 +659,61 @@ h2 {
     z-index: 2;
 }
 }
+
+.compatibility-section {
+  padding: 100px 6%;
+}
+
+.compatibility-layout {
+  max-width: 1400px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.compatibility-text h2 {
+  font-size: clamp(36px, 4vw, 65px);
+  margin: 25px 0;
+}
+
+.compatibility-text p {
+  line-height: 1.8;
+}
+
+.compatibility-text .small-text {
+  font-size: 14px;
+  margin-top: 20px;
+}
+
+.compatibility-images {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.compatibility-images img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #eeeee8;
+}
+
+@media (max-width: 768px) {
+  .compatibility-layout {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .compatibility-images {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+
+  .compatibility-images img {
+    height: 160px;
+  }
+}
